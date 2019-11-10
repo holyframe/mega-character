@@ -1,14 +1,11 @@
 fileFormatVersion: 2
-guid: 2262f5bc14b628a43b61601099a4bb21
+guid: 89e36ef929da75142a3cb5efe6b811c8
 ModelImporter:
   serializedVersion: 26
   internalIDToNameTable:
   - first:
-      74: 1827226128182048838
-    second: Take 001
-  - first:
-      74: -203655887218126122
-    second: Mage Walk
+      74: 2553375307219358918
+    second: Mage Standard Idle
   externalObjects: {}
   materials:
     importMaterials: 1
@@ -38,11 +35,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Mage Walk
-      takeName: mixamo.com
-      internalID: -203655887218126122
+      name: Mage Standard Idle
+      takeName: Mage Idle
+      internalID: 2553375307219358918
       firstFrame: 0
-      lastFrame: 65
+      lastFrame: 152
       wrapMode: 0
       orientationOffsetY: 0
       level: 0

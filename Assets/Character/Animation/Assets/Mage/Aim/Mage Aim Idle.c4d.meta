@@ -1,11 +1,11 @@
 fileFormatVersion: 2
-guid: aa6823021fcf4944796af3907b3b3ffb
+guid: bb5af3de4adb2ba499a24a4f7fdf370b
 ModelImporter:
   serializedVersion: 26
   internalIDToNameTable:
   - first:
-      74: 5297158816969015016
-    second: Mage Run
+      74: 2553375307219358918
+    second: Mage Aim Idle
   externalObjects: {}
   materials:
     importMaterials: 1
@@ -35,11 +35,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Mage Run
-      takeName: Mage Run
-      internalID: 5297158816969015016
+      name: Mage Aim Idle
+      takeName: Mage Idle
+      internalID: 2553375307219358918
       firstFrame: 0
-      lastFrame: 41
+      lastFrame: 152
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
